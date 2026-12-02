@@ -1,0 +1,1 @@
+module.exports={content:['./app/**/*.tsx','./components/**/*.tsx'],theme:{extend:{colors:{brand:'#4f46e5'},fontFamily:{display:['"Plus Jakarta Sans Variable"','system-ui','sans-serif'],sans:['"Inter Variable"','system-ui','sans-serif']}}},plugins:[]}
